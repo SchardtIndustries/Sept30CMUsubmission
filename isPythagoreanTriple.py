@@ -1,4 +1,4 @@
-def isPythagoreanTriple(a, b, c):
+def isPythagoreanTriple(a: int, b: int, c: int) -> bool:
     if a <= 0 or b <= 0 or c <= 0:
         return False
     return a**2 + b**2 == c**2

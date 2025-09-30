@@ -1,4 +1,4 @@
-def numberOfBricks(steps):
+def numberOfBricks(steps: int) -> int:
     totalBricks = 0
     for step in range(1, steps + 1):
         totalBricks += step

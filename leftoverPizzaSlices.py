@@ -1,10 +1,11 @@
 
 import math
 
-def leftoverPizzaSlices(students, slicesPerStudent):
+def leftoverPizzaSlices(students: int, slicesPerStudent: int) -> int:
+    numSlices = 8
     totalSlices = students * slicesPerStudent
-    numPizzas = math.ceil(totalSlices / 8)
-    leftoverSlices = (numPizzas * 8) - totalSlices
+    numPizzas = math.ceil(totalSlices / numSlices)
+    leftoverSlices = (numPizzas * numSlices) - totalSlices
     return leftoverSlices
 
 def testLeftoverPizzaSlices():
